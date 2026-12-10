@@ -1,11 +1,11 @@
 {
-    "capital": 478.3713,
+    "capital": 476.5618,
     "weights": {
         "BTC-USD": 0.0,
         "ETH-USD": 0.0,
         "SOL-USD": 0.0,
         "NVDA": 0.0,
-        "AAPL": 0.1185,
+        "AAPL": 0.0,
         "MSFT": 0.0,
         "^GSPC": 0.0,
         "GC=F": 0.0
@@ -2522,24 +2522,30 @@
             "capital": 478.37,
             "port_return_pct": 0.0114,
             "rebalanced": false
+        },
+        {
+            "date": "2026-12-10 23:47",
+            "capital": 476.56,
+            "port_return_pct": -0.3702,
+            "rebalanced": true
         }
     ],
     "last_prices": {
-        "BTC-USD": 48637.75,
-        "ETH-USD": 1477.0,
-        "SOL-USD": 60.73,
-        "NVDA": 132.89,
-        "AAPL": 352.4,
-        "MSFT": 457.85,
-        "^GSPC": 7257.4502,
-        "GC=F": 3804.1001
+        "BTC-USD": 46932.8008,
+        "ETH-USD": 1448.67,
+        "SOL-USD": 58.15,
+        "NVDA": 125.51,
+        "AAPL": 341.39,
+        "MSFT": 441.28,
+        "^GSPC": 7045.79,
+        "GC=F": 3705.3999
     },
     "buy_prices": {
         "BTC-USD": 0.0,
         "ETH-USD": 0.0,
         "SOL-USD": 0.0,
         "NVDA": 0.0,
-        "AAPL": 330.595,
+        "AAPL": 0.0,
         "MSFT": 0.0,
         "^GSPC": 0.0,
         "GC=F": 0.0
