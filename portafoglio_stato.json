@@ -2822,12 +2822,18 @@
             "capital": 476.56,
             "port_return_pct": 0.0,
             "rebalanced": false
+        },
+        {
+            "date": "2026-12-26 11:30",
+            "capital": 476.56,
+            "port_return_pct": 0.0,
+            "rebalanced": false
         }
     ],
     "last_prices": {
-        "BTC-USD": 48983.1094,
-        "ETH-USD": 1561.58,
-        "SOL-USD": 59.92,
+        "BTC-USD": 49342.6094,
+        "ETH-USD": 1573.24,
+        "SOL-USD": 60.15,
         "NVDA": 142.3698,
         "AAPL": 344.9697,
         "MSFT": 463.93,
