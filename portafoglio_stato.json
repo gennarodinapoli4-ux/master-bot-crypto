@@ -12,11 +12,6 @@
     },
     "history": [
         {
-            "date": "2026-10-28 19:40",
-            "capital": 500.0,
-            "port_return_pct": 0.0
-        },
-        {
             "date": "2026-10-28 20:33",
             "capital": 500.0,
             "port_return_pct": 0.0
@@ -2962,12 +2957,18 @@
             "capital": 476.56,
             "port_return_pct": 0.0,
             "rebalanced": false
+        },
+        {
+            "date": "2027-01-02 11:09",
+            "capital": 476.56,
+            "port_return_pct": 0.0,
+            "rebalanced": false
         }
     ],
     "last_prices": {
-        "BTC-USD": 47161.6602,
-        "ETH-USD": 1542.64,
-        "SOL-USD": 57.86,
+        "BTC-USD": 47122.2109,
+        "ETH-USD": 1524.98,
+        "SOL-USD": 57.6,
         "NVDA": 134.84,
         "AAPL": 336.84,
         "MSFT": 456.99,
